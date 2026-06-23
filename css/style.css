@@ -23,3 +23,7 @@ body {
 /* .hidden {
     visibility: hidden;
 } */
+
+#result-display {
+    min-height: 20px;
+}
