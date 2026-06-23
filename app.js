@@ -1,7 +1,9 @@
 /*-------------- Constants --------------*/
+const choicesArr = ['rock', 'paper', 'scissors']
 
 /*-------------- Variables --------------*/
 let userChoice = ''
+let computerChoice = ''
 
 /*------ Cached Element References ------*/
 const choices = document.querySelector('#choices')
@@ -16,9 +18,7 @@ const reset = document.querySelector('#reset')
 choices.addEventListener('click', function(event){
     userChoice = event.target.id
 
-    // we want to hide buttons that are not userChoice
     if (userChoice === 'rock'){
-        // add hidden class to paper and scissors buttons
         paper.classList.add('hidden')
         scissors.classList.add('hidden')
     } else if (userChoice === 'paper') {
@@ -29,7 +29,12 @@ choices.addEventListener('click', function(event){
         paper.classList.add('hidden')
     }
 
+    // computer makes a choice
+    let randomIndex = Math.floor(Math.random() * 3)
+    computerChoice = choicesArr[randomIndex]
+
     console.log('userChoice: ', userChoice)
+    console.log('computerChoice: ', computerChoice)
 })
 
 reset.addEventListener('click', function(){
