@@ -19,14 +19,14 @@ choices.addEventListener('click', function(event){
     userChoice = event.target.id
 
     if (userChoice === 'rock'){
-        paper.classList.add('hidden')
-        scissors.classList.add('hidden')
+        paper.setAttribute('disabled', 'disabled')
+        scissors.setAttribute('disabled', 'disabled')
     } else if (userChoice === 'paper') {
-        rock.classList.add('hidden')
-        scissors.classList.add('hidden')
+        rock.setAttribute('disabled', 'disabled')
+        scissors.setAttribute('disabled', 'disabled')
     } else {
-        rock.classList.add('hidden')
-        paper.classList.add('hidden')
+        rock.setAttribute('disabled', 'disabled')
+        paper.setAttribute('disabled', 'disabled')
     }
 
     // computer makes a choice
@@ -38,9 +38,9 @@ choices.addEventListener('click', function(event){
 })
 
 reset.addEventListener('click', function(){
-    paper.classList.remove('hidden')
-    scissors.classList.remove('hidden')
-    rock.classList.remove('hidden')
+    paper.removeAttribute('disabled')
+    scissors.removeAttribute('disabled')
+    rock.removeAttribute('disabled')
 })
 
 /*-------------- Functions --------------*/
